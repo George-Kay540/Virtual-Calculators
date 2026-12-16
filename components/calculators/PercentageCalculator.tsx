@@ -95,6 +95,9 @@ const PercentageCalculator: React.FC = () => {
             </div>
           </Card>
         </div>
+
+        <div className="w-28 h-[1.5px] bg-ocean-200/90 rounded-full my-2" aria-hidden="true" />
+
         <div className="w-full max-w-[360px]">
           <Card title="Value is what %" result={c2.res} onCalc={calc2} onClear={() => setC2({x:'',y:'',res:'-'})}>
             <div className="flex flex-col items-center gap-3 w-full">
@@ -103,6 +106,9 @@ const PercentageCalculator: React.FC = () => {
             </div>
           </Card>
         </div>
+
+        <div className="w-28 h-[1.5px] bg-ocean-200/90 rounded-full my-2" aria-hidden="true" />
+
         <div className="w-full max-w-[360px]">
           <Card title="Percentage Change" result={c3.res} onCalc={calc3} onClear={() => setC3({x:'',y:'',res:'-'})}>
             <div className="flex flex-col items-center gap-3 w-full">
@@ -111,6 +117,9 @@ const PercentageCalculator: React.FC = () => {
             </div>
           </Card>
         </div>
+
+        <div className="w-28 h-[1.5px] bg-ocean-200/90 rounded-full my-2" aria-hidden="true" />
+
         <div className="w-full max-w-[360px]">
           <Card title="Value is % of What" result={c4.res} onCalc={calc4} onClear={() => setC4({x:'',y:'',res:'-'})}>
             <div className="flex flex-col items-center gap-3 w-full">

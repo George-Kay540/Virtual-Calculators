@@ -240,6 +240,8 @@ export default function FractionCalculator() {
           </Card>
         </div>
 
+        <div className="w-28 h-[1.5px] bg-ocean-200/90 rounded-full my-2" aria-hidden="true" />
+
         <div className="w-full max-w-[360px]">
           <Card title="Mixed Numbers Calculator" result={mixedRes} steps={mixedSteps} onCalc={calcMixed} onClear={() => { setMixed({w1:'',n1:'',d1:'',w2:'',n2:'',d2:'',op:'+'}); setMixedRes(null); setMixedSteps(null); }}>
             <div className="flex items-center gap-2">
@@ -256,6 +258,8 @@ export default function FractionCalculator() {
           </Card>
         </div>
 
+        <div className="w-28 h-[1.5px] bg-ocean-200/90 rounded-full my-2" aria-hidden="true" />
+
         <div className="w-full max-w-[360px]">
           <Card title="Decimal to Fraction" result={decRes} steps={decSteps} onCalc={calcDec} onClear={() => { setDecIn(''); setDecRes(null); setDecSteps(null); }}>
             <div className="flex items-center gap-3">
@@ -269,6 +273,8 @@ export default function FractionCalculator() {
             </div>
           </Card>
         </div>
+
+        <div className="w-28 h-[1.5px] bg-ocean-200/90 rounded-full my-2" aria-hidden="true" />
 
         <div className="w-full max-w-[360px]">
           <Card title="Fraction to Decimal" result={f2dRes} steps={f2dSteps} onCalc={calcF2D} onClear={() => { setF2D({n:'',d:''}); setF2DRes(null); setF2DSteps(null); }}>
