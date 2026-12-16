@@ -67,7 +67,7 @@ const Sidebar: React.FC<SidebarProps> = ({ activeType, onSelect, isOpen, onClose
                   <item.icon size={18} strokeWidth={isActive ? 2.5 : 2} />
                 </div>
                 <div className="text-left flex-1 min-w-0">
-                  <div className={`text-sm whitespace-nowrap overflow-hidden text-ellipsis ${isActive ? 'font-bold' : 'font-semibold'}`}>
+                  <div className={`text-xs whitespace-nowrap overflow-hidden text-ellipsis ${isActive ? 'font-bold' : 'font-semibold'}`}>
                     {item.label}
                   </div>
                 </div>
