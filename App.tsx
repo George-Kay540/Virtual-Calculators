@@ -10,7 +10,8 @@ import AboutPage from './components/pages/AboutPage';
 import TermsPage from './components/pages/TermsPage';
 import PrivacyPage from './components/pages/PrivacyPage';
 import { Menu } from 'lucide-react';
-import { Analytics } from '@vercel/analytics/react';
+
+const Analytics: React.FC = () => null;
 
 const SEO_DATA: Record<CalculatorType, { title: string; description: string; keywords: string }> = {
   [CalculatorType.BASIC]: {
